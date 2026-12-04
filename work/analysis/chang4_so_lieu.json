@@ -1,0 +1,228 @@
+{
+ "bang": [
+  {
+   "nhom": "Ghé qua",
+   "so_nguoi": 359,
+   "pct_nguoi_hoat_dong": 61.1,
+   "pct_K4": 20.1,
+   "ngay_hoc_trung_vi": 1.0,
+   "pct_xem_het_it_nhat_1_video": 10.6,
+   "video_xem_het_trung_vi": 0.0,
+   "ty_le_xem_het_cap_da_mo": 7.6,
+   "cap_da_mo": 1389,
+   "pct_co_tin_tu_viet": 16.7,
+   "tin_tu_viet_trung_binh": 0.7,
+   "pct_tra_loi_ban_hoc_ai": 0.8,
+   "pct_tung_thay_loi_ban_hoc_ai": 48.5,
+   "tra_loi_tren_100_loi_hien_ra": 1.0,
+   "pct_co_bam_nut": 5.8,
+   "tin_bam_nut_trung_binh": 0.1,
+   "nguoi_hd_tu_17_11": 137,
+   "pct_mo_so": 32.8,
+   "pct_viet_so": 6.6
+  },
+  {
+   "nhom": "Học đều",
+   "so_nguoi": 158,
+   "pct_nguoi_hoat_dong": 26.9,
+   "pct_K4": 5.1,
+   "ngay_hoc_trung_vi": 3.0,
+   "pct_xem_het_it_nhat_1_video": 71.5,
+   "video_xem_het_trung_vi": 2.0,
+   "ty_le_xem_het_cap_da_mo": 55.3,
+   "cap_da_mo": 2260,
+   "pct_co_tin_tu_viet": 29.7,
+   "tin_tu_viet_trung_binh": 0.6,
+   "pct_tra_loi_ban_hoc_ai": 3.8,
+   "pct_tung_thay_loi_ban_hoc_ai": 95.6,
+   "tra_loi_tren_100_loi_hien_ra": 0.1,
+   "pct_co_bam_nut": 25.9,
+   "tin_bam_nut_trung_binh": 1.7,
+   "nguoi_hd_tu_17_11": 117,
+   "pct_mo_so": 29.9,
+   "pct_viet_so": 0.0
+  },
+  {
+   "nhom": "Học chủ động",
+   "so_nguoi": 71,
+   "pct_nguoi_hoat_dong": 12.1,
+   "pct_K4": 5.6,
+   "ngay_hoc_trung_vi": 4.0,
+   "pct_xem_het_it_nhat_1_video": 80.3,
+   "video_xem_het_trung_vi": 6.0,
+   "ty_le_xem_het_cap_da_mo": 57.8,
+   "cap_da_mo": 1281,
+   "pct_co_tin_tu_viet": 95.8,
+   "tin_tu_viet_trung_binh": 11.0,
+   "pct_tra_loi_ban_hoc_ai": 43.7,
+   "pct_tung_thay_loi_ban_hoc_ai": 100.0,
+   "tra_loi_tren_100_loi_hien_ra": 2.4,
+   "pct_co_bam_nut": 52.1,
+   "tin_bam_nut_trung_binh": 3.2,
+   "nguoi_hd_tu_17_11": 60,
+   "pct_mo_so": 55.0,
+   "pct_viet_so": 26.7
+  }
+ ],
+ "nguoi_hoat_dong": 588,
+ "chu_dong_vi_sao": {
+  "tu_viet_5": 60,
+  "tra_loi_ai_2": 19,
+  "y_so_1": 16
+ },
+ "chu_dong_theo_nhom_lop": {
+  "AI20K Level 3-4": 67,
+  "3A": 2,
+  "3B": 2
+ },
+ "nhieu_tin_chi_bam_nut": 3,
+ "nhieu_tin_chi_bam_nut_o_nhom": {
+  "Học đều": 3
+ },
+ "mau_300_theo_nhom": {
+  "Ghé qua": {
+   "tin": 40,
+   "nguoi": 26,
+   "pct_hoc_sau": 5.0,
+   "pct_bam_nut": 22.5,
+   "pct_khong_de_hoc": 32.5
+  },
+  "Học chủ động": {
+   "tin": 172,
+   "nguoi": 50,
+   "pct_hoc_sau": 21.5,
+   "pct_bam_nut": 39.5,
+   "pct_khong_de_hoc": 9.3
+  },
+  "Học đều": {
+   "tin": 46,
+   "nguoi": 22,
+   "pct_hoc_sau": 0.0,
+   "pct_bam_nut": 78.3,
+   "pct_khong_de_hoc": 6.5
+  }
+ },
+ "pro_user": {
+  "HV2CCF09": {
+   "nhom_lop": "AI20K Level 3-4",
+   "nhom": "Học chủ động",
+   "tin": 38,
+   "nhan_A": {
+    "neu_y_rieng": 14,
+    "hoi_sau": 2,
+    "tu_hoi": 2,
+    "dap_ngan": 20,
+    "bam_nut": 0,
+    "coc_loc": 0,
+    "ngoai_bai": 0
+   },
+   "pct_hoc_sau": 42.1,
+   "ngay_hoc": 4,
+   "video_xem_het": 21,
+   "y_so": 0,
+   "tra_loi_ai": 30,
+   "ngay_nhan_tin": 2,
+   "gio_mo_video_nhieu_nhat": [
+    22,
+    9,
+    10
+   ],
+   "ngay_dau": "2026-11-10",
+   "ngay_cuoi": "2026-11-15",
+   "tu_choi": 1,
+   "bo_sung_ngoai_bai": 0
+  },
+  "HV2F457E": {
+   "nhom_lop": "AI20K Level 3-4",
+   "nhom": "Học chủ động",
+   "tin": 49,
+   "nhan_A": {
+    "neu_y_rieng": 2,
+    "hoi_sau": 2,
+    "tu_hoi": 23,
+    "dap_ngan": 0,
+    "bam_nut": 1,
+    "coc_loc": 8,
+    "ngoai_bai": 13
+   },
+   "pct_hoc_sau": 8.2,
+   "ngay_hoc": 6,
+   "video_xem_het": 4,
+   "y_so": 0,
+   "tra_loi_ai": 2,
+   "ngay_nhan_tin": 6,
+   "gio_mo_video_nhieu_nhat": [
+    21,
+    7,
+    14
+   ],
+   "ngay_dau": "2026-11-10",
+   "ngay_cuoi": "2026-11-28",
+   "tu_choi": 11,
+   "bo_sung_ngoai_bai": 7
+  },
+  "HVE1F2C5": {
+   "nhom_lop": "AI20K Level 3-4",
+   "nhom": "Học chủ động",
+   "tin": 34,
+   "nhan_A": {
+    "neu_y_rieng": 5,
+    "hoi_sau": 11,
+    "tu_hoi": 6,
+    "dap_ngan": 9,
+    "bam_nut": 3,
+    "coc_loc": 0,
+    "ngoai_bai": 0
+   },
+   "pct_hoc_sau": 47.1,
+   "ngay_hoc": 7,
+   "video_xem_het": 15,
+   "y_so": 0,
+   "tra_loi_ai": 11,
+   "ngay_nhan_tin": 4,
+   "gio_mo_video_nhieu_nhat": [
+    11,
+    12,
+    9
+   ],
+   "ngay_dau": "2026-11-09",
+   "ngay_cuoi": "2026-11-20",
+   "tu_choi": 1,
+   "bo_sung_ngoai_bai": 0
+  },
+  "HVFE6ABE": {
+   "nhom_lop": "AI20K Level 3-4",
+   "nhom": "Học chủ động",
+   "tin": 51,
+   "nhan_A": {
+    "neu_y_rieng": 6,
+    "hoi_sau": 5,
+    "tu_hoi": 9,
+    "dap_ngan": 1,
+    "bam_nut": 30,
+    "coc_loc": 0,
+    "ngoai_bai": 0
+   },
+   "pct_hoc_sau": 21.6,
+   "ngay_hoc": 13,
+   "video_xem_het": 53,
+   "y_so": 19,
+   "tra_loi_ai": 4,
+   "ngay_nhan_tin": 11,
+   "gio_mo_video_nhieu_nhat": [
+    8,
+    22,
+    5
+   ],
+   "ngay_dau": "2026-11-09",
+   "ngay_cuoi": "2026-11-25",
+   "tu_choi": 1,
+   "bo_sung_ngoai_bai": 15
+  }
+ },
+ "pro_user_tong": {
+  "tin": 172,
+  "pct_hoc_sau": 27.3
+ },
+ "html_phan_C": "<div class=\"row\">\n<div class=\"card\"><h3>Ba nhóm người học và cách họ dùng ba tính năng</h3>\n<p class=\"q\">588 người học hoạt động từ 07/10. Ghé qua: ≤1 ngày học thật. Học chủ động: ≥2 ngày học thật và (≥5 tin tự viết, hoặc ≥2 lần trả lời bạn học AI, hoặc ≥1 ý trong sổ). Học đều: ≥2 ngày học thật, còn lại.</p>\n<table><tr><th>Nhóm</th><th style=\"text-align:right\">Người</th><th style=\"text-align:right\">% hoạt động</th><th style=\"text-align:right\">Xem hết (cặp đã mở)</th><th style=\"text-align:right\">Tin tự viết / người</th><th style=\"text-align:right\">Có bấm nút</th><th style=\"text-align:right\">Viết sổ (từ 17/11)</th></tr><tr><td><span class=\"sw\" style=\"background:#9aa5b1\"></span>Ghé qua</td><td style=\"text-align:right\">359</td><td style=\"text-align:right\">61,1%</td><td style=\"text-align:right\">7,6%</td><td style=\"text-align:right\">0,7</td><td style=\"text-align:right\">5,8%</td><td style=\"text-align:right\">6,6%</td></tr><tr><td><span class=\"sw\" style=\"background:#257de0\"></span>Học đều</td><td style=\"text-align:right\">158</td><td style=\"text-align:right\">26,9%</td><td style=\"text-align:right\">55,3%</td><td style=\"text-align:right\">0,6</td><td style=\"text-align:right\">25,9%</td><td style=\"text-align:right\">0,0%</td></tr><tr><td><span class=\"sw\" style=\"background:#f47230\"></span>Học chủ động</td><td style=\"text-align:right\">71</td><td style=\"text-align:right\">12,1%</td><td style=\"text-align:right\">57,8%</td><td style=\"text-align:right\">11,0</td><td style=\"text-align:right\">52,1%</td><td style=\"text-align:right\">26,7%</td></tr></table>\n<p class=\"note\">Xem hết <b>không</b> dùng để chia nhóm, nên so được: Học chủ động xem hết 57,8% cặp đã mở, Học đều 55,3%, Ghé qua 7,6%. Ghé qua chiếm 61,1% người hoạt động.</p></div>\n<div class=\"card\"><h3>Tỷ lệ xem hết theo nhóm</h3><p class=\"q\">Cặp người × video đã mở, luật ≥80% như N3</p><svg viewBox=\"0 0 520 130\" width=\"100%\" role=\"img\" aria-label=\"Tỷ lệ xem hết theo nhóm\"><text x=\"0\" y=\"29\" class=\"lab\">Ghé qua</text><rect x=\"120\" y=\"12\" width=\"39.4\" height=\"24\" rx=\"3\" fill=\"#9aa5b1\"/><text x=\"165.4\" y=\"29\" class=\"lab\"><tspan font-weight=\"600\">7,6%</tspan></text><text x=\"0\" y=\"67\" class=\"lab\">Học đều</text><rect x=\"120\" y=\"50\" width=\"287.0\" height=\"24\" rx=\"3\" fill=\"#257de0\"/><text x=\"413.0\" y=\"67\" class=\"lab\"><tspan font-weight=\"600\">55,3%</tspan></text><text x=\"0\" y=\"105\" class=\"lab\">Học chủ động</text><rect x=\"120\" y=\"88\" width=\"300.0\" height=\"24\" rx=\"3\" fill=\"#f47230\"/><text x=\"426.0\" y=\"105\" class=\"lab\"><tspan font-weight=\"600\">57,8%</tspan></text></svg></div>\n</div>\n<div class=\"row\">\n<div class=\"card\"><h3>4 pro user: chủ động, nhưng có sâu không?</h3>\n<p class=\"q\">Nhãn A cho mọi tin của 4 người (bộ nhãn Chặng 3). Học sâu = <code>hoi_sau</code> + <code>neu_y_rieng</code>.</p>\n<table><tr><th>Mã</th><th style=\"text-align:right\">Tin</th><th style=\"text-align:right\">Học sâu</th><th style=\"text-align:right\">Bấm nút</th><th style=\"text-align:right\">Cộc lốc / ngoài bài</th><th style=\"text-align:right\">% học sâu</th></tr><tr><td><code>HVE1F2C5</code></td><td style=\"text-align:right\">34</td><td style=\"text-align:right\">16</td><td style=\"text-align:right\">3</td><td style=\"text-align:right\">0</td><td style=\"text-align:right\">47,1%</td></tr><tr><td><code>HV2CCF09</code></td><td style=\"text-align:right\">38</td><td style=\"text-align:right\">16</td><td style=\"text-align:right\">0</td><td style=\"text-align:right\">0</td><td style=\"text-align:right\">42,1%</td></tr><tr><td><code>HVFE6ABE</code></td><td style=\"text-align:right\">51</td><td style=\"text-align:right\">11</td><td style=\"text-align:right\">30</td><td style=\"text-align:right\">0</td><td style=\"text-align:right\">21,6%</td></tr><tr><td><code>HV2F457E</code></td><td style=\"text-align:right\">49</td><td style=\"text-align:right\">4</td><td style=\"text-align:right\">1</td><td style=\"text-align:right\">21</td><td style=\"text-align:right\">8,2%</td></tr></table>\n<p class=\"note\">Cả 4 người cùng nhắn nhiều, nhưng tỷ lệ tin học sâu chênh từ 8,2% tới 47,1%. Trên mẫu 300 tin, tin của nhóm Học chủ động có 21,5% học sâu, của nhóm Học đều 0,0%.</p></div>\n<div class=\"card\"><h3>Đã từng trả lời bạn học AI</h3><p class=\"q\">Dù 95,6% người Học đều đã thấy ít nhất 1 lời bạn học AI. Trả lời là một điều kiện vào nhóm chủ động, nên chỉ để mô tả</p><svg viewBox=\"0 0 520 130\" width=\"100%\" role=\"img\" aria-label=\"Đã từng trả lời bạn học AI\"><text x=\"0\" y=\"29\" class=\"lab\">Ghé qua</text><rect x=\"120\" y=\"12\" width=\"5.5\" height=\"24\" rx=\"3\" fill=\"#9aa5b1\"/><text x=\"131.5\" y=\"29\" class=\"lab\"><tspan font-weight=\"600\">0,8%</tspan></text><text x=\"0\" y=\"67\" class=\"lab\">Học đều</text><rect x=\"120\" y=\"50\" width=\"26.1\" height=\"24\" rx=\"3\" fill=\"#257de0\"/><text x=\"152.1\" y=\"67\" class=\"lab\"><tspan font-weight=\"600\">3,8%</tspan></text><text x=\"0\" y=\"105\" class=\"lab\">Học chủ động</text><rect x=\"120\" y=\"88\" width=\"300.0\" height=\"24\" rx=\"3\" fill=\"#f47230\"/><text x=\"426.0\" y=\"105\" class=\"lab\"><tspan font-weight=\"600\">43,7%</tspan></text></svg></div>\n</div>"
+}

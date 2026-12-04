@@ -1,0 +1,86 @@
+{
+ "A": {
+  "neu_y_rieng": 11,
+  "hoi_sau": 29,
+  "tu_hoi": 73,
+  "dap_ngan": 20,
+  "bam_nut": 113,
+  "coc_loc": 13,
+  "ngoai_bai": 41
+ },
+ "B": {
+  "hieu_khai_niem": 150,
+  "kiem_tra_hieu": 38,
+  "lam_bai": 29,
+  "dinh_huong": 18,
+  "giai_thich_them": 13,
+  "ve_lop_va_ai": 16,
+  "khong_nhu_cau_hoc": 31,
+  "khac": 5
+ },
+ "tu_go_n": 214,
+ "tu_go_A": {
+  "neu_y_rieng": 11,
+  "hoi_sau": 29,
+  "tu_hoi": 73,
+  "dap_ngan": 20,
+  "bam_nut": 27,
+  "coc_loc": 13,
+  "ngoai_bai": 41
+ },
+ "sau_pct": 13.3,
+ "khong_hoc_pct": 18.0,
+ "oos_n": 37,
+ "oos_A": {
+  "ngoai_bai": 27,
+  "tu_hoi": 3,
+  "bam_nut": 3,
+  "coc_loc": 2,
+  "hoi_sau": 1,
+  "neu_y_rieng": 1
+ },
+ "oos_B": {
+  "khong_nhu_cau_hoc": 17,
+  "ve_lop_va_ai": 9,
+  "hieu_khai_niem": 4,
+  "dinh_huong": 3,
+  "lam_bai": 2,
+  "khac": 1,
+  "kiem_tra_hieu": 1
+ },
+ "tu_choi_nham": {
+  "n": 10,
+  "tren": 37
+ },
+ "bo_sung_n": 42,
+ "bo_sung_bam_nut": 31,
+ "H2_tin_cuoi_bi_tu_choi": 16.9,
+ "H2_ty_le_nen": 12.7,
+ "H2_n_nguoi": 261,
+ "nguoi_trong_mau": 124,
+ "top1_nguoi_chiem": 17,
+ "theo_khoa": {
+  "AI20K": {
+   "n": 240,
+   "sau_pct": 15.0,
+   "bam_nut_pct": 47.1
+  },
+  "K4": {
+   "n": 60,
+   "sau_pct": 6.7,
+   "bam_nut_pct": 0.0
+  }
+ },
+ "H1_sau": {
+  "khong": {
+   "nguoi": 74,
+   "cap": 1165,
+   "xem_het_pct": 60.9
+  },
+  "co_tin_sau": {
+   "nguoi": 24,
+   "cap": 542,
+   "xem_het_pct": 66.4
+  }
+ }
+}
