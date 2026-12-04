@@ -143,7 +143,15 @@ Gợi ý để soi khi đọc:
   - Lượng dùng nhảy vọt ngày 27/11 (45 người mở sổ), trùng ngày đông nhất của ngày học 14–15.
   - 96% nhận xét của Snoop đều có phần "cần sửa", nên **không tách được ý nào "đạt"** từ data.
 
-### C. Phân nhóm người dùng (điền ở Chặng 4)
+### C. Phân nhóm người dùng (Chặng 4)
+
+Chi tiết ở [4-segments.md](4-segments.md); phần C của dashboard vẽ từ `bang_tong_hop/C2_nhom_nguoi_dung.csv`.
+
+- 588 người học hoạt động, chia theo số đếm hành vi (không dùng tỷ lệ xem hết để chia, tránh vòng lặp):
+  - **Ghé qua** (≤1 ngày học thật): 359 người, 61,1%. Xem hết 7,6%.
+  - **Học đều** (≥2 ngày, không đủ điều kiện chủ động): 158 người, 26,9%. Xem hết 55,3%.
+  - **Học chủ động** (≥2 ngày và ≥5 tin tự viết, hoặc ≥2 lần trả lời bạn học AI, hoặc ≥1 ý trong sổ): 71 người, 12,1%. Xem hết 57,8%.
+- Học đều và học chủ động xem hết gần bằng nhau; khác nhau ở chỗ có hỏi, có trả lời bạn học AI hay không.
 
 ### Ba insight
 
