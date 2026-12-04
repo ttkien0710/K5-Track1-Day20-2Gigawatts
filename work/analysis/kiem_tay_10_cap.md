@@ -14,7 +14,7 @@ Chọn ngẫu nhiên 10 cặp người × video trong khoá AI20K (hạt giống
 | 2026-11-25 08:18:30 | video_segments_flushed |  | 145.2-189.4 | ended | 0 | 0 | 1 |  |  |
 | 2026-11-25 08:18:30 | video_ended |  |  |  |  |  |  |  |  |
 
-**Kết luận tay:** xem hết / không, vì …
+**Kết luận tay:** **xem hết**, vì mở từ 0s và phát liên tục tới cuối (`0–134,2`, `134,2–145,2`, `145,2–189,4` trên độ dài 189s), chỉ dừng nhẹ vài lần, không tua và không chuyển tab, kết thúc bằng `video_ended`.
 
 ## Cặp 2: `HV3FB9E8` × `d03-r2-v01` (độ dài 229 giây)
 
@@ -29,7 +29,7 @@ Chọn ngẫu nhiên 10 cặp người × video trong khoá AI20K (hạt giống
 | 2026-11-11 12:38:58 | video_segments_flushed |  |  | hidden | 0 | 1 | 1 |  |  |
 | 2026-11-15 16:01:57 | video_opened | 0 |  |  |  |  |  |  |  |
 
-**Kết luận tay:** xem hết / không, vì …
+**Kết luận tay:** **không xem hết**, vì chỉ phát đúng 3,3 giây đầu (`0–3,3` trên 229s, khoảng 1%) rồi dừng và chuyển tab (`hidden`) liên tục; 4 ngày sau mở lại nhưng không phát thêm giây nào.
 
 ## Cặp 3: `HV375E8A` × `d03-r2-v01` (độ dài 229 giây)
 
@@ -59,7 +59,7 @@ Chọn ngẫu nhiên 10 cặp người × video trong khoá AI20K (hạt giống
 | 2026-11-10 15:01:08 | video_segments_flushed |  | 222.3-229.2 | ended | 0 | 0 | 1 |  |  |
 | 2026-11-10 15:01:08 | video_ended |  |  |  |  |  |  |  |  |
 
-**Kết luận tay:** xem hết / không, vì …
+**Kết luận tay:** **xem hết**, vì phát đoạn `0–19,3` rồi tua qua khoảng `19,3–55,1` (bỏ ~35,8 giây ở đầu, tương đương 15,6%), sau đó xem trọn từ `55,1` tới `229,2` (`video_ended`) và còn tua lùi nhiều lần trong khoảng `111,5–196,9`. Tổng phủ không trùng đạt ~84% (≥80%); nếu cộng thẳng có trùng sẽ bị vống lên 122%.
 
 ## Cặp 4: `HV218F0E` × `d01-r1-v01` (độ dài 344 giây)
 
@@ -68,7 +68,7 @@ Chọn ngẫu nhiên 10 cặp người × video trong khoá AI20K (hạt giống
 | 2026-11-09 09:10:45 | video_opened | 0 |  |  |  |  |  |  |  |
 | 2026-11-09 09:12:04 | video_segments_flushed |  | 0-65.5 | unmount | 0 | 0 | 1 |  |  |
 
-**Kết luận tay:** xem hết / không, vì …
+**Kết luận tay:** **không xem hết**, vì chỉ xem 65,5 giây đầu (`0–65,5` trên 344s, khoảng 19%) rồi đóng (`unmount`).
 
 ## Cặp 5: `HVDEC27B` × `d11-r1-v01` (độ dài 245 giây)
 
@@ -91,7 +91,7 @@ Chọn ngẫu nhiên 10 cặp người × video trong khoá AI20K (hạt giống
 | 2026-11-27 17:18:48 | video_segments_flushed |  | 207.4-221.3 | hidden | 0 | 0 | 1 |  |  |
 | 2026-11-27 17:18:48 | video_segments_flushed |  |  | hidden | 0 | 1 | 1 |  |  |
 
-**Kết luận tay:** xem hết / không, vì …
+**Kết luận tay:** **không xem hết**, vì mở 2 lần nhưng tua nhảy cóc qua nhiều khúc lớn (bỏ trống `0–66,4`, `94,6–188,6` và `221,3–245`), các đoạn thực sự phát ghép lại chỉ khoảng 61 giây trên 245s (~25%), không có `video_ended`.
 
 ## Cặp 6: `HV59EAB4` × `d04-r3-v03` (độ dài 163 giây)
 
@@ -99,7 +99,7 @@ Chọn ngẫu nhiên 10 cặp người × video trong khoá AI20K (hạt giống
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-11-16 09:25:36 | video_opened | 0 |  |  |  |  |  |  |  |
 
-**Kết luận tay:** xem hết / không, vì …
+**Kết luận tay:** **không xem hết**, vì chỉ có 1 dòng `video_opened`, không có dòng phát đoạn video nào (0%).
 
 ## Cặp 7: `HV739156` × `d02-r2-v03` (độ dài 174 giây)
 
@@ -158,7 +158,7 @@ Chọn ngẫu nhiên 10 cặp người × video trong khoá AI20K (hạt giống
 | 2026-11-17 16:16:02 | video_segments_flushed |  | 166-174.2 | ended | 0 | 0 | 1 |  |  |
 | 2026-11-17 16:16:02 | video_ended |  |  |  |  |  |  |  |  |
 
-**Kết luận tay:** xem hết / không, vì …
+**Kết luận tay:** **xem hết**, vì học qua 2 ngày (16/11 và 17/11), tua lùi xem lại nhiều lần đoạn `0–63,8` rồi phát liền mạch từ `63,8` tới `174,2` (`video_ended`), sau đó mở lại ở giây 166 xem nốt cuối. Phủ trọn 100% video (cộng thẳng có trùng vống lên 229%).
 
 ## Cặp 8: `HV365409` × `d07-r2-v05` (độ dài 224 giây)
 
@@ -170,7 +170,7 @@ Chọn ngẫu nhiên 10 cặp người × video trong khoá AI20K (hạt giống
 | 2026-11-14 07:12:41 | video_segments_flushed |  | 160.5-223.9 | ended | 0 | 0 | 1 |  |  |
 | 2026-11-14 07:12:41 | video_ended |  |  |  |  |  |  |  |  |
 
-**Kết luận tay:** xem hết / không, vì …
+**Kết luận tay:** **xem hết**, vì mở từ 0s và phát trọn ba đoạn nối tiếp (`0–142,9`, `142,9–160,5`, `160,5–223,9` trên 224s), không tua và không chuyển tab, kết thúc bằng `video_ended` (100%).
 
 ## Cặp 9: `HVDE6A26` × `d08-r1-v04` (độ dài 170 giây)
 
@@ -181,7 +181,7 @@ Chọn ngẫu nhiên 10 cặp người × video trong khoá AI20K (hạt giống
 | 2026-11-16 07:04:10 | video_segments_flushed |  | 111.4-170.5 | ended | 0 | 0 | 1 |  |  |
 | 2026-11-16 07:04:10 | video_ended |  |  |  |  |  |  |  |  |
 
-**Kết luận tay:** xem hết / không, vì …
+**Kết luận tay:** **xem hết**, vì mở từ 0s và phát trọn hai đoạn nối tiếp (`0–111,4`, `111,4–170,5` trên 170s), không tua và không chuyển tab, kết thúc bằng `video_ended` (100%).
 
 ## Cặp 10: `HV66CBDC` × `d06-r1-v02` (độ dài 230 giây)
 
@@ -193,7 +193,7 @@ Chọn ngẫu nhiên 10 cặp người × video trong khoá AI20K (hạt giống
 | 2026-11-20 22:58:57 | video_segments_flushed |  | 181.8-230.2 | ended | 0 | 0 | 1 |  |  |
 | 2026-11-20 22:58:57 | video_ended |  |  |  |  |  |  |  |  |
 
-**Kết luận tay:** xem hết / không, vì …
+**Kết luận tay:** **xem hết**, vì phát `0–106,8`, tua lùi nhẹ 7 giây về `99,7` rồi phát liền mạch tới `230,2` (`video_ended`). Phủ 100% không trùng (cộng thẳng có trùng là 103%).
 
 ---
 

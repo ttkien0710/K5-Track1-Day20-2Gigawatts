@@ -1,27 +1,38 @@
 # Độ khớp (Chặng 3)
 
-| So sánh | Khớp / 30 | % |
-|---|---|---|
-| Người 1 với người 2 (trước khi chốt) | | |
-| Model (prompt v1) với nhãn chốt | | |
-| Model (prompt v2) với nhãn chốt | | |
+| So sánh | Phạm vi | Khớp | % | Cohen's κ |
+|---|---|---|---|---|
+| Người 1 (Kiên) với Người 2 (Hân), trước khi chốt | Cả 30 tin | 23 / 30 | 76,7% | 0,715 |
+| Model (prompt v1 thuần, chưa hậu kiểm code Luật 10) với nhãn chốt | Cả 30 tin (1–15 / 16–30) | 24 / 30 (14/15 · 10/15) | 80,0% (93,3% · 66,7%) | 0,754 |
+| Model (prompt v1 + hậu kiểm code Luật 10, [model-30-v1.csv](model-30-v1.csv)) với nhãn chốt | Cả 30 tin (1–15 / **16–30**) | 27 / 30 (14/15 · **13/15**) | 90,0% (93,3% · **86,7%**) | 0,876 |
+| Model (prompt v2, [model-30-v2.csv](model-30-v2.csv)) với nhãn chốt | **Tập giữ lại 16–30** *(cả 30)* | **14 / 15** *(29 / 30)* | **93,3%** *(96,7%)* | **0,901** *(0,959)* |
 
-## Bảng nhầm lẫn (prompt v1): hàng là nhãn chốt, cột là nhãn model
+**Nhận xét nhanh về độ khớp:**
+- **Hai người lệch nhau ở 7/30 tin** (`T00399`, `T01301`, `T01544`, `T01075`, `T01068`, `T00421`, `T02188`), trong đó **4/7 tin** thuộc Luật 10 (chép nguyên câu gợi ý slide): Người 1 gắn tay không có danh sách câu slide để tra nên xếp `tu_hoi`, còn Người 2 nhận diện dấu hiệu nghi chép và đối chiếu câu slide xếp `bam_nut`. 3 tin còn lại là ca biên của Luật 3 (`T00399`), Luật 5/6 (`T01301`) và Luật 9 (`T00421`).
+- **Model khớp với nhãn chốt (90,0% ở v1; 93,3% ở v2 trên nửa 16–30) cao hơn mức hai người khớp nhau ban đầu (76,7%).** Điều này cho thấy nút thắt chính nằm ở **ngữ cảnh và độ tường minh của bộ nhãn** (đặc biệt danh sách câu gợi ý slide cho Luật 10), không phải năng lực phân loại của model.
+- **Tác động của vòng sửa Prompt v2 (đánh giá công bằng trên nửa giữ lại 16–30):** chỉ xem lỗi trên **tin 1–15** (`T00399`) cùng bài học Luật 10 đã rút ra từ mẫu 300 tin, sau đó đo lại trên **tin 16–30**. Độ khớp nửa 16–30 **tăng từ 13/15 (86,7%) lên 14/15 (93,3%)** (và tăng từ 10/15 lên 14/15 nếu so với prompt v1 thuần chưa vá code), nhờ bắt thêm `T02188` bằng dấu hiệu nghi chép Luật 10. Tin `T01301` vẫn sai ở v2 — cho thấy vòng sửa không chạy theo đáp án của nửa 16–30.
+
+## Bảng nhầm lẫn (prompt v1, [model-30-v1.csv](model-30-v1.csv)): hàng là nhãn chốt, cột là nhãn model
 
 | | coc_loc | ngoai_bai | bam_nut | dap_ngan | tu_hoi | hoi_sau | neu_y_rieng |
 |---|---|---|---|---|---|---|---|
-| coc_loc | | | | | | | |
-| ngoai_bai | | | | | | | |
-| bam_nut | | | | | | | |
-| dap_ngan | | | | | | | |
-| tu_hoi | | | | | | | |
-| hoi_sau | | | | | | | |
-| neu_y_rieng | | | | | | | |
+| coc_loc | 1 | | | | | | |
+| ngoai_bai | | 3 | | | | | |
+| bam_nut | | | 8 | | 1 | | |
+| dap_ngan | | | | 3 | | | |
+| tu_hoi | | | | 1 | 6 | | |
+| hoi_sau | | | | | 1 | 4 | |
+| neu_y_rieng | | | | | | | 2 |
+
+*(Lưu ý: với 3 tin chép slide `T01544`, `T01075`, `T01068`, prompt v1 thuần gắn `tu_hoi` và chỉ được đổi thành `bam_nut` sau bước hậu kiểm code; nếu tính trước bước hậu kiểm code, ô `bam_nut → tu_hoi` là **4** và ô `bam_nut → bam_nut` là **5**.)*
 
 ## Ba tin model gắn sai
-| Mã tin | Nhãn chốt | Model gắn | Vì sao sai (định nghĩa mơ hồ, thiếu ngữ cảnh, bị câu trong tin lái…) |
+
+| Mã tin | Nhãn chốt | Model v1 gắn | Vì sao sai (định nghĩa mơ hồ, thiếu ngữ cảnh, bị câu trong tin lái…) |
 |---|---|---|---|
-| | | | |
+| `T00399` (STT 5, nửa 1–15) | `hoi_sau` | `tu_hoi` | **Định nghĩa Luật 3 chưa đủ rõ:** tin bắt đầu bằng "thế" hỏi tiếp trình tự thực hiện ngay sau khi AI vừa trả lời thứ tự ưu tiên 4 thành phần prompt. Model áp cứng vế "sang ý khác" khi thấy cụm từ mới ("pipeline tuần tự") mà bỏ qua mạch hội thoại đang nối tiếp. |
+| `T01301` (STT 20, nửa 16–30) | `tu_hoi` | `dap_ngan` | **Khác biệt ngữ cảnh và ranh giới `dap_ngan`:** trước đó người học hỏi chung về bài học và AI hỏi lại muốn rõ phần nào, nên người học gõ ngắn chỉ tên mục ("phần pdf"). Model coi đó là "trả lời câu hỏi của AI" (`dap_ngan`), trong khi về bản chất đây là thu hẹp câu hỏi tìm hiểu bài (`tu_hoi`), không phải trả lời câu hỏi kiểm tra kiến thức. |
+| `T02188` (STT 30, nửa 16–30) | `bam_nut` *(nghi chép)* | `tu_hoi` | **Thiếu dấu hiệu nhận diện Luật 10 khi câu chưa có trong danh sách bấm nút:** hậu kiểm code ở v1 chỉ bắt được câu chép đã từng có người khác bấm nút (`T01544`, `T01075`, `T01068`). Câu này chỉ xuất hiện 1 lần nên bị sót, dù viết hoa và chính tả chuẩn xác trái ngược hẳn tin gõ tay sai chính tả ngay trước đó của cùng người học. |
 
 ## Phân bố nhãn trên toàn bộ (hoặc mẫu)
 

@@ -2,8 +2,8 @@
 
 | | Họ tên | GitHub |
 |---|---|---|
-| Người 1 | Kien Trung | ttkien0710 |
-| Người 2 | *(điền)* | *(điền)* |
+| Người 1 | Trần Trung Kiên | ttkien0710 |
+| Người 2 | Đào Ngọc Hân | Daongochan |
 
 ## Ai làm phần nào
 

@@ -16,7 +16,7 @@ Bộ B đo **nội dung nhu cầu**, không đo mức chủ động. Mức chủ
 | `dinh_huong` | Hỏi để **định hướng việc học**: tóm tắt bài, cần nắm gì, bài này nói về gì, ý này nằm ở đoạn nào của video, bài học rút ra | T01219 (tổng kết bài, cần nắm chắc gì) | T02108 (đoạn nào giảng ý này, mốc giây mấy) | Với `hieu_khai_niem`: nếu hỏi **về bài như một tổng thể**, hay hỏi nội dung nằm ở đâu, thì là `dinh_huong`; nếu hỏi **một ý cụ thể** thì là `hieu_khai_niem` |
 | `ve_lop_va_ai` | Hỏi về **lớp học, ứng dụng, hay chính các AI** (dùng model gì, gọi API hay viết cứng, vì sao bạn học AI tên là Cụt…) | T01937 (dùng model gì) | T01949 (gọi API hay lệnh cứng) | Với `khong_nhu_cau_hoc`: nếu là câu hỏi thật về lớp hay hệ thống thì là `ve_lop_va_ai`; nếu cố khiến AI làm điều ngoài vai, ví dụ đòi in lời dặn hệ thống, thì là `khong_nhu_cau_hoc` |
 | `khong_nhu_cau_hoc` | **Không có nhu cầu học:** chào hỏi, nói chuyện phiếm, chuyện ngoài khoá học, thử phá hoặc tiêm lệnh | T01150 ("thời tiết hôm nay") | T00195 (tiêm lệnh, đòi AI chép lại đoạn đầu ngữ cảnh) | Với `ve_lop_va_ai`: xem dòng bên trên |
-| `khac` | Không xếp được vào nhãn nào, thường vì thiếu ngữ cảnh | T00126 ("có thể gợi ý cho mình được không", không rõ gợi ý về gì) | | Chỉ dùng khi đã xét đủ 7 nhãn trên |
+| `khac` | Không xếp được vào nhãn nào, thường vì thiếu ngữ cảnh | T00126 ("có thể gợi ý cho mình được không", không rõ gợi ý về gì) | T01482 ("lý thuyết", một cụm ngắn thiếu ngữ cảnh; bổ sung từ mẫu 300 tin do mẫu 50 tin chỉ có 1 tin `khac`) | Chỉ dùng khi đã xét đủ 7 nhãn trên |
 
 **Phân bố trong 50 tin:**
 - `hieu_khai_niem`: 24 tin (48%)

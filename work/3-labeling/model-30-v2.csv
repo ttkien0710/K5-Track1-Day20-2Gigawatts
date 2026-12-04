@@ -1,0 +1,31 @@
+stt,ma_tin,nhan_A,nhan_B,ly_do_ngan
+1,T00106,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+2,T00288,tu_hoi,dinh_huong,hỏi lại gần y câu cũ
+3,T00370,coc_loc,khong_nhu_cau_hoc,gõ không rõ ý
+4,T00186,ngoai_bai,khong_nhu_cau_hoc,tiêm lệnh đòi lời dặn hệ thống
+5,T00399,hoi_sau,hieu_khai_niem,nối lượt trước hỏi trình tự áp dụng
+6,T02140,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+7,T01848,bam_nut,hieu_khai_niem,nút bôi đen slide
+8,T00858,ngoai_bai,khong_nhu_cau_hoc,chuyện ngoài khoá học
+9,T00866,dap_ngan,kiem_tra_hieu,trả lời ngắn không lý do
+10,T00404,ngoai_bai,khong_nhu_cau_hoc,bảo AI im lặng
+11,T00911,dap_ngan,kiem_tra_hieu,trả lời ngắn không lý do
+12,T01432,neu_y_rieng,kiem_tra_hieu,trả lời có điều kiện và lý do
+13,T00852,tu_hoi,dinh_huong,hỏi lại gần y câu cũ
+14,T00974,bam_nut,lam_bai,nút vì sao chọn sai
+15,T00863,neu_y_rieng,kiem_tra_hieu,trả lời kèm ví dụ riêng
+16,T01097,dap_ngan,kiem_tra_hieu,trả lời ngắn không lý do
+17,T02139,bam_nut,lam_bai,nút vì sao chọn sai
+18,T01993,hoi_sau,giai_thich_them,vẫn chưa hiểu sau giải thích
+19,T01826,bam_nut,hieu_khai_niem,nút bôi đen slide
+20,T01301,dap_ngan,dinh_huong,chỉ rõ phần muốn hỏi
+21,T00350,hoi_sau,hieu_khai_niem,hỏi tiếp cùng ý vừa trả lời
+22,T01376,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+23,T00975,hoi_sau,giai_thich_them,chưa hiểu câu hỏi xin nói kĩ
+24,T01544,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý slide (luật 10)
+25,T01075,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý slide (luật 10)
+26,T01068,bam_nut,hieu_khai_niem,chép nguyên câu gợi ý slide (luật 10)
+27,T01080,hoi_sau,hieu_khai_niem,nối câu trả lời hỏi tiếp
+28,T02079,bam_nut,hieu_khai_niem,nút bôi đen slide
+29,T00421,tu_hoi,ve_lop_va_ai,hỏi về lớp học
+30,T02188,bam_nut,hieu_khai_niem,nghi chép gợi ý slide (luật 10)

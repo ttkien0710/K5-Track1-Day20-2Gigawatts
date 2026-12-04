@@ -88,28 +88,39 @@ Các tỷ lệ trung bình chỉ đổi dưới 1 điểm, nhưng số tin đổ
 
 ## Kiểm tay 10 cặp người × video (Bước 4)
 
-10 cặp được chọn ngẫu nhiên (hạt giống 20). Mỗi cặp có đầy đủ các dòng dấu vết trong [analysis/kiem_tay_10_cap.md](analysis/kiem_tay_10_cap.md). Kết quả của luật nằm ở cuối file đó: **hãy tự kết luận trước rồi mới mở phần đó ra so**.
+10 cặp được chọn ngẫu nhiên (hạt giống 20). Mỗi cặp có đầy đủ các dòng dấu vết và phần kết luận tay trong [analysis/kiem_tay_10_cap.md](analysis/kiem_tay_10_cap.md).
 
-Khớp … / 10. Những trường hợp lệch và vì sao: *(hai bạn tự điền sau khi đọc)*
+**Khớp 10 / 10** (6 cặp xem hết: Cặp 1, 3, 7, 8, 9, 10; 4 cặp không xem hết: Cặp 2, 4, 5, 6). Không có trường hợp lệch giữa kết luận đọc log tay và luật độ phủ không trùng ≥80%.
 
-Gợi ý để soi khi đọc:
-- **Cặp 3:** cộng thẳng ra 122% nhưng phần không trùng chỉ 84%, vì người học tua lại.
-- **Cặp 7:** cộng thẳng ra 229%, nghĩa là xem lại gần như cả video.
-- **Cặp 2:** chỉ phát 3 giây rồi chuyển tab nhiều lần.
+Các ca đáng chú ý khi kiểm tay:
+- **Cặp 3 (`HV375E8A` × `d03-r2-v01`):** bỏ khoảng 36 giây đầu (`19,3–55,1`), nhưng xem trọn phần sau và tua lùi nghe kỹ nhiều lần. Cộng thẳng có trùng vống lên **122%**, trong khi gộp đoạn trùng là **84%** — minh họa rõ vì sao phải loại đoạn trùng.
+- **Cặp 7 (`HV739156` × `d02-r2-v03`):** xem qua 2 ngày và tua lại nhiều lần đoạn `0–63,8` trước khi xem hết tới cuối; cộng thẳng ra **229%**, gộp đoạn trùng là **100%**.
+- **Cặp 2 (`HV3FB9E8`) và Cặp 6 (`HV59EAB4`):** chỉ phát 3,3 giây rồi chuyển tab liên tục (1%) hoặc chỉ mở video mà không phát giây nào (0%).
+- **Cặp 5 (`HVDEC27B` × `d11-r1-v01`):** mở 2 lần nhưng tua nhảy cóc qua nhiều đoạn dài, tổng phủ chỉ 25% nên không xem hết dù có nhiều dòng sự kiện.
 
 ## Đối chiếu với AI (Bước 4)
 
-*(Hai bạn tự làm: đưa hai câu hỏi cùng các file data cho một công cụ AI khác, ở chế độ không lấy dữ liệu để huấn luyện, rồi dán nguyên câu trả lời vào đây. Các số của nhóm đã có sẵn bên dưới.)*
+Nhóm đưa hai câu hỏi trên cùng bộ data cho một công cụ AI khác là **Codex** (chế độ không lấy dữ liệu để huấn luyện), rồi đối chiếu với số của nhóm.
 
 **Câu hỏi 1:** "Bao nhiêu % người học xem hết video?"
-- Câu trả lời của AI (dán nguyên):
+- Câu trả lời của AI (dán nguyên từ Codex):
+  > Với toàn bộ bản xuất, 214 trong 594 tài khoản từng mở video có ít nhất một sự kiện `video_ended`, tương đương 36,0%. Tôi dùng `video_ended` để nhận diện việc video chạy tới cuối và chưa lọc nhóm tài khoản.
 - Số của chúng tôi: **42,5%** số cặp người × video đã mở được xem hết (4.930 cặp, người học hoạt động 07/10–30/11, đã lọc test). Tính theo người: **35,7%** người có mở video đã xem hết ít nhất 1 video (583 người).
-- Khác ở đâu, vì sao, bên nào đúng hơn theo tiêu chí nào: *(khi so, soi bốn điều: AI dùng `video_ended` hay độ phủ; có tính đoạn trùng không, vì có thể ra số trên 100%; đơn vị là lượt mở hay cặp người × video; có lọc `dev` và `(không ghi)` không)*
+- Khác ở đâu, vì sao, bên nào đúng hơn theo tiêu chí nào:
+  1. **Đơn vị đo:** Codex tính theo **người** (ít nhất 1 video có `video_ended`, mẫu số 594 người), còn KPI chính của nhóm tính theo **cặp người × video** (42,5% trên 4.930 cặp) để đo độ sâu xem từng bài. Khi đưa về cùng đơn vị người, số của nhóm là **35,7%** (583 người), gần mức 36,0% nhưng chênh do các nguyên nhân bên dưới.
+  2. **Luật "xem hết":** Codex dùng `video_ended`, bỏ qua trường hợp tua tới cuối hoặc mở từ giữa (toàn data có 87 cặp có `video_ended` nhưng phủ <80%, ngược lại 205 cặp phủ ≥80% nhưng thiếu `video_ended`). Luật độ phủ không trùng ≥80% của nhóm phản ánh đúng hơn việc video có thật sự được phát hay không và tránh lỗi cộng trùng vượt 100% (946 cặp).
+  3. **Lọc tài khoản:** Codex chưa lọc `dev` và `(không ghi)` nên mẫu số là 594 thay vì 583.
+  4. **Đánh giá:** số của nhóm đúng hơn cho quyết định sản phẩm vì đã làm sạch tài khoản thử, tách rõ đơn vị đo (cặp vs người) và đo phần video thực phát thay vì tin vào cờ `video_ended`.
 
 **Câu hỏi 2:** "Bao nhiêu % người học dùng trợ giảng AI?"
-- Câu trả lời của AI:
+- Câu trả lời của AI (dán nguyên từ Codex):
+  > Có 299 trong 2.115 tài khoản gửi ít nhất một tin cho AI trong toàn bộ bản xuất, tương đương 14,1%. Mẫu số gồm cả tài khoản chưa có hoạt động. Số này tính cả tin tạo qua nút.
 - Số của chúng tôi: **29,8%** (175/588 người học hoạt động có ≥1 tin tự viết). Nếu tính cả tin bấm nút thì 34,9% (205/588). Nếu chia cho tổng tài khoản lớp thì chỉ 8,6% (175/2.036).
-- Khác ở đâu, vì sao: *(khi so, soi ba điều: mẫu số là tổng tài khoản hay người hoạt động; có tính tin bấm nút không; có đếm file `06` (lời AI hiện ra) như là "dùng" không)*
+- Khác ở đâu, vì sao, bên nào đúng hơn theo tiêu chí nào:
+  1. **Mẫu số và khung thời gian:** Codex chia cho **toàn bộ 2.115 tài khoản** (gồm 1.362 tài khoản lớp chưa từng mở app và các tài khoản `dev`, `labcoach-k3`, `(không ghi)`), đồng thời gộp cả giai đoạn trước 07/10 (299 người). Điều này kéo tỷ lệ tụt xuống **14,1%**, thấp hơn hơn một nửa so với thực tế trên nhóm người thật sự có vào app (588 người hoạt động từ 07/10).
+  2. **Tin bấm nút:** Codex gộp cả câu tự điền do bấm nút (`bam_nut`), trong khi nhóm tách riêng tin tự viết (29,8%) khỏi tổng có bấm nút (34,9%) để không nhầm thao tác bấm gợi ý với việc tự đặt câu hỏi.
+  3. **File `06`:** Codex không đếm nhầm file `06` (lời AI hiện ra) là hành động người học — điểm này đúng.
+  4. **Đánh giá:** số của nhóm (29,8% tự viết trên người hoạt động, kèm mức 34,9% nếu gồm bấm nút) đúng và công bằng hơn để đánh giá mức chấp nhận tính năng AI, đồng thời minh bạch mọi ngã rẽ về mẫu số và định nghĩa.
 
 ## Dashboard (Bước 5)
 

@@ -28,11 +28,12 @@ Data là bản xuất ngày 30/11, nên các thao tác dùng thử hôm nay khô
 - Sổ hiểu bài: viết một ý, Snoop nhận xét, rồi app hỏi "có giúp bạn hiểu rõ hơn không": ![](./img/so-hieu-bai-1.png) ![](./img/so-hieu-bai-2.png)
 - Ghi chú chốt ý của Dino Thích Viết: ![](./img/dino-1.png)
 
-Câu trả lời đó có giúp bạn hiểu không, vì sao: *(nháp, sửa lại theo cảm nhận của bạn)*
+**Nhận xét câu trả lời của Snoop (có giúp hiểu không, vì sao):**
 
 - **Câu về "helpful": có giúp.** Snoop trả lời đúng ý trong bài: "helpful" là nhãn do LLM judge chấm, không kiểm số tiền hoàn đúng hay sai, nên 9/9 trace hoàn sai tiền vẫn được chấm "helpful". Câu trả lời dẫn tới slide 2, đưa các mốc thời gian để mở lại đoạn giảng, và báo trước rằng Phần 4 (mốc 00:38) sẽ mổ kỹ chỗ này.
 - **Câu về "bảng thẻ", "danh sách": không giúp.** Đây là tính năng của chính Preclass, nhưng Snoop coi là "ngoài bài giảng", rồi đưa ra một định nghĩa chung chung không khớp với tính năng trên app. Ví dụ, "danh sách" trong sổ thật ra là danh sách các ý chính cần viết lại (bộ đếm 0/4), nhưng Snoop mô tả nó là "danh sách kiểm, mỗi mục có người nhận". Snoop còn tự gắn với "hội đồng hỏi về phần của bạn", một bối cảnh không liên quan.
 - **Nhận xét của Snoop trong Sổ hiểu bài: có giúp.** Nhận xét chỉ ra cụ thể phần đúng (định nghĩa đạt/không đạt, mã trace làm bằng chứng) và phần còn thiếu (điều kiện trượt trả lời được có/không, tên cụ thể và tầng, số lần gặp và mức nguy hại, cách chấm). Nhận xét còn chỉ đúng đoạn nên nghe lại (02:11). Trợ giảng chỉ biết nội dung bài học, không biết về chính sản phẩm. Trong log, lượt hỏi này trông vẫn giống một lượt hỏi đáp bình thường.
+- **Trải nghiệm kiểm chéo của thành viên thứ hai:** hỏi Snoop về giả định độc lập giữa các lần chạy lại (`p = 0,8`, trung bình `1/p = 1,25` lần chạy), trả lời bạn học AI Ducky về sự khác nhau giữa tỷ lệ lần chạy đầu thất bại (20%) và ticket cần người làm lại (3%), và viết ý chính về chi phí mỗi việc thành công trong Sổ hiểu bài — nhận xét của Snoop đều bám sát slide và chỉ đúng phần thiếu ở tử số/mẫu số.
 
 ## Core Action Card (Bước 2)
 
